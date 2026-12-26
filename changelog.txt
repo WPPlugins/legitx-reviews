@@ -1,0 +1,71 @@
+LegitX Reviews — Complete changelog
+
+= 3.6.24 =
+* Harden public review access and review eligibility, enqueue public assets, and migrate SMTP key storage into protected WordPress uploads without rotating existing credentials.
+
+= 3.6.23 =
+* Remove the obsolete generic REST storage endpoint.
+* Complete internal LegitX identifier standardization.
+* Preserve existing review data and native administration settings.
+
+= 3.6.22 =
+* Standardize plugin source identity and remove obsolete development branding.
+
+= 3.6.21 =
+* Update pinned stylesheet build dependencies and regenerate the admin stylesheet.
+
+= 3.6.20 =
+* Fix review detail navigation and allowlisted review ID.
+* Correct translation domain and exclude destructive QA utility.
+
+= 3.6.19 =
+* Prevent duplicate CSV review and photo imports.
+* Add full review preview and independent photo removal.
+* Simplify review completion and photo upload messages.
+
+= 3.6.18 =
+* Generate signed review links before either mail transport sends; never send a legacy ID-only customer link.
+* Preserve apostrophes, quotes and literal backslashes in saved email templates.
+
+= 3.6.17 =
+* Isolate LegitX native SMTP from competing WordPress mail providers; display selected test transport and redacted failures without fallback.
+* Correct email template logo picker initialization.
+* Preview carousel settings with interactive sample cards and navigation.
+
+= 3.6.16 =
+* Restore the visible carousel option switches and align controls inside layout profiles.
+
+= 3.6.15 =
+* Independent list, grid, carousel and gallery display defaults.
+* Gallery limits count individual photos rather than reviews.
+* Preserve placement overrides while inheriting saved display defaults.
+
+= 3.6.14 =
+
+* Keep Elementor photo galleries at their configured container width on published pages, matching the editor preview while respecting explicit widget sizing.
+
+= 3.6.13 =
+
+* Add a development-only, explicitly confirmed, bounded product review reset that clears native reviews and legacy review copies without deleting products, orders or media files.
+* Prevent migrated legacy reviews from reappearing after deletion; retire matching legacy copies on permanent native deletion.
+* Style the CSV file chooser as a button and clarify export scope.
+
+= 3.6.12 =
+
+* Include review IDs and photo URLs in CSV exports; import existing Media Library image references and optionally copy external image URLs to local attachments.
+* Report partial photo imports without discarding saved reviews, with URL, media type, size and download bounds.
+
+= 3.6.11 =
+
+* Apply saved Display settings to the public list, grid, carousel and related widgets, with scoped styles and functional display controls.
+* Inherit global defaults unless a shortcode or Elementor placement deliberately overrides them; fix non-product page filtering for Elementor review grids and lists.
+
+= 3.6.10 =
+
+* Use the WordPress direct filesystem API for private SMTP key writability checks without changing encrypted credentials.
+* Correct inline SMTP status notice styling and review/request filtered counts and empty states.
+* Review aggregate and custom-table query findings with narrow documented justifications.
+
+= 3.6.9 =
+
+* Updated request event time formatting and added plugin metadata for the submission package.
